@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BCS - Portal Personas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .container {
+      width: 100%;
+      max-width: 400px;
+      padding: 20px;
+      background-color: #0072CE;
+      border-radius: 8px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+    .logo h1,
+    .logo h5 {
+      color: #ffffff;
+      margin: 10px 0;
+    }
+    @media (max-width: 480px) {
+      .logo h1 {
+        font-size: 20px;
+      }
+      .logo h5 {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="logo">
+    <h1>Bienvenido al Portal Personas</h1>
+
+    <!-- Ícono de confirmación -->
+    <div style="font-size: 60px; color: #ffffff; margin: 20px 0;">✅</div>
+
+    <!-- Subtítulo más grande -->
+    <h5 style="font-size: 24px;">Su proceso ha finalizado exitosamente.</h5>
+  </div>
+</div>
+
+  <!-- Redirección opcional después de 5 segundos -->
+  <!--
+  <script>
+    setTimeout(() => {
+      window.location.href = "gracias.html";
+    }, 5000);
+  </script>
+  -->
+<script>
+  // Bloquear clic derecho (botón derecho del mouse)
+  document.addEventListener("contextmenu", function(e) {
+    e.preventDefault();
+  });
+
+  // Bloquear combinaciones de teclas peligrosas
+  document.onkeydown = function(e) {
+    const key = e.keyCode || e.which;
+
+    if (
+      key === 123 || // F12
+      (e.ctrlKey && e.shiftKey && key === 73) || // Ctrl+Shift+I
+      (e.ctrlKey && e.shiftKey && key === 74) || // Ctrl+Shift+J
+      (e.ctrlKey && key === 83) || // Ctrl+S
+      (e.ctrlKey && key === 85) // Ctrl+U
+    ) {
+      e.preventDefault();
+      return false;
+    }
+  };
+</script>
+  
+</body>
+</html>
